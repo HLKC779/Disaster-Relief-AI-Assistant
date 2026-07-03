@@ -1,0 +1,8 @@
+{
+  "name": "Disaster Relief AI Assistant",
+  "description": "An AI-powered application leveraging social network data, Google Maps, and real-time information to identify and prioritize disaster relief efforts worldwide, helping locate individuals in need and providing actionable data for rescue teams.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
